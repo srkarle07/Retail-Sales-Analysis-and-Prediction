@@ -1,0 +1,22 @@
+Feature,Importance,Importance (%),Category
+lag_7,0.30419464957364845,30.419464957364845,Historical Lag Features
+day_of_week,0.20053619497175829,20.053619497175827,Calendar and Time Features
+is_weekend,0.1145018355738238,11.450183557382381,Calendar and Time Features
+time_index,0.05306618836372977,5.3066188363729765,Calendar and Time Features
+lag_28,0.05189351891267058,5.189351891267058,Historical Lag Features
+rolling_mean_7,0.04205958300296024,4.205958300296024,Rolling Statistical Features
+lag_1,0.03549669683039954,3.549669683039954,Historical Lag Features
+lag_14,0.033185807275254,3.3185807275254,Historical Lag Features
+rolling_mean_28,0.027540221002576058,2.7540221002576057,Rolling Statistical Features
+lag_2,0.02225873923333606,2.225873923333606,Historical Lag Features
+rolling_mean_14,0.017715781489897744,1.7715781489897744,Rolling Statistical Features
+rolling_std_7,0.017051767686549864,1.7051767686549864,Rolling Statistical Features
+rolling_std_14,0.01658458202078901,1.658458202078901,Rolling Statistical Features
+lag_3,0.016017877068644288,1.6017877068644288,Historical Lag Features
+week_of_year,0.015523909759168838,1.5523909759168837,Calendar and Time Features
+day_of_month,0.014272266159850359,1.427226615985036,Calendar and Time Features
+rolling_std_28,0.013391162968128716,1.3391162968128716,Rolling Statistical Features
+month,0.004514306696188345,0.4514306696188345,Calendar and Time Features
+quarter,0.00019491141062619486,0.019491141062619486,Calendar and Time Features
+is_month_end,0.0,0.0,Calendar and Time Features
+is_month_start,0.0,0.0,Calendar and Time Features

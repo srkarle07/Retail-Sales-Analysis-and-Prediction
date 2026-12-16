@@ -1,0 +1,2 @@
+forecast_date,predicted_sales_gbp,model
+2011-12-09,62429.258442940845,Tuned Random Forest

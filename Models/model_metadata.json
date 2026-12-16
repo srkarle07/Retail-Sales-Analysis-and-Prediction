@@ -1,0 +1,60 @@
+{
+    "model_type": "RandomForestRegressor",
+    "target": "daily_sales",
+    "currency": "GBP",
+    "forecast_horizon_days": 1,
+    "features": [
+        "day_of_week",
+        "day_of_month",
+        "month",
+        "quarter",
+        "week_of_year",
+        "is_weekend",
+        "is_month_start",
+        "is_month_end",
+        "time_index",
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "lag_28",
+        "rolling_mean_7",
+        "rolling_std_7",
+        "rolling_mean_14",
+        "rolling_std_14",
+        "rolling_mean_28",
+        "rolling_std_28"
+    ],
+    "lag_days": [
+        1,
+        2,
+        3,
+        7,
+        14,
+        28
+    ],
+    "rolling_windows": [
+        7,
+        14,
+        28
+    ],
+    "hyperparameters": {
+        "max_depth": 8,
+        "max_features": 0.7,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "n_estimators": 200
+    },
+    "training_observations": 345,
+    "training_start": "2010-12-29",
+    "training_end": "2011-12-08",
+    "calendar_origin": "2010-12-01",
+    "evaluation_model_metrics": {
+        "Model": "Tuned Random Forest",
+        "MAE": 10958.13314991222,
+        "RMSE": 15337.879645089239,
+        "R2 Score": 0.6137504334786985
+    },
+    "sklearn_version": "1.7.2"
+}
